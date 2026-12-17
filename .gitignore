@@ -13,6 +13,8 @@ artifacts/
 # BEGIN CURRENT VERSION
 versions/*/
 !versions/1.8.0/
+!versions/1.9.0/
+versions/1.9.0/delivery-local.json
 # END CURRENT VERSION
 
 
