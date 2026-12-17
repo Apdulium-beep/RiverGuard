@@ -1,0 +1,1611 @@
+{
+  "Notes": "Diagnostic deviations only; 5% acceptance not approved. K is inferred from reference H/V, Nr=Kgm is a hypothesis; V agreement is not independent validation. No fitted corrections.",
+  "Oreshko": {
+    "ReferenceSourceDischarge": 297.15,
+    "SourceDeviationPercent": -92.26116996639729,
+    "ComputedSource": {
+      "ModelVersion": "RG-Volna / experimental 1",
+      "Input": {
+        "CalculationMode": "\u041F\u043E\u0434 \u0412\u043E\u043B\u043D\u0443 \u00B7 \u044D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439",
+        "Method1997": {
+          "ReferenceDepth": 45,
+          "ReservoirWidth": 345,
+          "AreaFraction": 0.5
+        },
+        "VolnaComparison": {
+          "ReferenceDepth": 5,
+          "ReservoirWidth": 120,
+          "WidthFraction": 0.1,
+          "ReferenceSourceDischarge": null,
+          "SourceProvenance": ""
+        },
+        "Isodates": {
+          "LeftDepthStep": 1,
+          "RightDepthStep": 1,
+          "LeftVelocityStep": 1,
+          "RightVelocityStep": 1,
+          "TimeStepHours": 2
+        },
+        "SchemaVersion": 1,
+        "Name": "\u041E\u0440\u0435\u0448\u043A\u043E \u00B7 \u0441\u043E\u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0441 \u0412\u043E\u043B\u043D\u043E\u0439 (\u043D\u0435 \u0432\u0430\u043B\u0438\u0434\u0430\u0446\u0438\u044F)",
+        "Scenario": "\u041F\u0440\u043E\u0440\u044B\u0432 \u043F\u043B\u043E\u0442\u0438\u043D\u044B",
+        "ReservoirLevel": 71.3,
+        "DamBed": 65.3,
+        "ReservoirVolume": 11.6,
+        "ReservoirArea": 2.32,
+        "ReservoirReferenceLevel": null,
+        "BreachWidth": 12,
+        "UseDestructionFraction": false,
+        "DamLength": 120,
+        "DestructionFraction": 0.1,
+        "SillElevation": 70.2,
+        "FormationMinutes": 0,
+        "DischargeCoefficient": 0.385,
+        "GateHeight": 2,
+        "OutletDiameter": 2,
+        "LowerDepth": 5,
+        "LowerBedElevation": null,
+        "LowerWidth": 140,
+        "LowerVelocity": 0.5,
+        "DurationHours": 3,
+        "Cells": 100,
+        "ArrivalThreshold": 0.05,
+        "EvacuationHours": 1.5,
+        "Notes": "\u0414\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u043E\u0435 \u0441\u043E\u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u043E \u0438\u043C\u0435\u044E\u0449\u0438\u043C\u0441\u044F \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430\u043C. K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 \u044D\u0442\u0430\u043B\u043E\u043D\u043D\u044B\u0445 H/V, \u043D\u0435 \u0438\u0437 \u0433\u0435\u043E\u043C\u0435\u0442\u0440\u0438\u0438. N\u0440=Kgm \u2014 \u043D\u0435\u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u0430\u044F \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. Q\u2080 \u0432\u044B\u0447\u0438\u0441\u043B\u044F\u0435\u0442\u0441\u044F \u043F\u043E \u0432\u043E\u0434\u043E\u0441\u043B\u0438\u0432\u0443, \u041D\u0415 \u043F\u043E\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D \u0438\u0437 \u043E\u0442\u0447\u0451\u0442\u0430. \u0421\u043E\u0432\u043F\u0430\u0434\u0435\u043D\u0438\u0435 \u0441 \u00AB\u0412\u043E\u043B\u043D\u043E\u0439\u00BB \u043D\u0435 \u043E\u0431\u0435\u0449\u0430\u0435\u0442\u0441\u044F. \u0410\u0432\u0442\u043E\u0440 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F: Apdulium-beep.",
+        "Executor": "",
+        "HydroUnitNumber": "",
+        "Zones": {
+          "FloodDepth": 0,
+          "DangerDepth": 1.5,
+          "DestructionDepth": 3,
+          "UseDepthAndVelocity": false,
+          "AlternativeDepth": 1,
+          "AlternativeVelocity": 0.7,
+          "DestructionArrivalHours": 1
+        },
+        "CalculationHistory": [],
+        "Sections": [
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5878081079926527,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+            "Distance": 100,
+            "Bed": 60,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 72,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 73
+              },
+              {
+                "Distance": 65,
+                "Elevation": 74
+              },
+              {
+                "Distance": 69,
+                "Elevation": 75
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 70.5
+              },
+              {
+                "Distance": 95,
+                "Elevation": 71
+              },
+              {
+                "Distance": 105,
+                "Elevation": 71.4
+              }
+            ]
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5648288874981766,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+            "Distance": 800,
+            "Bed": 59,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 73,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 69
+              },
+              {
+                "Distance": 65,
+                "Elevation": 71
+              },
+              {
+                "Distance": 69,
+                "Elevation": 72
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 68
+              },
+              {
+                "Distance": 95,
+                "Elevation": 69
+              },
+              {
+                "Distance": 105,
+                "Elevation": 71
+              }
+            ]
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5668546285616647,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+            "Distance": 1600,
+            "Bed": 58,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 73,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 68
+              },
+              {
+                "Distance": 65,
+                "Elevation": 70
+              },
+              {
+                "Distance": 69,
+                "Elevation": 72
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 75
+              },
+              {
+                "Distance": 95,
+                "Elevation": 77
+              },
+              {
+                "Distance": 105,
+                "Elevation": 79
+              }
+            ]
+          }
+        ]
+      },
+      "VolnaComparison": {
+        "SourceRule": "Q\u2080=0,375\u00B7(\u0415\u0440\u00B7\u0412\u0432)\u00B7\u221A(2g)\u00B7(H\u0440\u2212P)^1,5; Mat_model.pdf, \u0441. 3, 5\u20136; \u0447\u0442\u0435\u043D\u0438\u0435 \u043D\u0430\u043F\u043E\u0440\u0430 H=H\u0440\u2212P",
+        "SourceProvenance": "Mat_model.pdf, \u0438\u0441\u0445. \u211661 \u043E\u0442 31.07.2025; \u0438\u043D\u0442\u0435\u0440\u043F\u0440\u0435\u0442\u0430\u0446\u0438\u044F \u0432 docs/volna-comparison.md",
+        "ReservoirShape": 1,
+        "AccidentVolumeMillion": 11.6,
+        "ReleasedVolumeMillion": 1.933333333333333,
+        "BreachWidth": 12,
+        "HeadOverSill": 1.0999999999999943,
+        "WeirDischarge": 22.99593344485046,
+        "WeirDeviationPercent": null,
+        "SourcePeakDischarge": 22.99593344485046,
+        "EmptyingHours": 100.98081705259727,
+        "ZeroDepth": 2.5108015213876937,
+        "NoAccident": false,
+        "Iterations": 3,
+        "FrontCorrections": 0,
+        "SubsequentCorrections": 0
+      },
+      "Rows": [
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+          "Q": {
+            "Actual": 119.322306230806,
+            "Reference": 306.95,
+            "Difference": -187.62769376919397,
+            "Percent": -61.12646807922919
+          },
+          "H": {
+            "Actual": 6.256328382356431,
+            "Reference": 6.82,
+            "Difference": -0.5636716176435694,
+            "Percent": -8.264979730844125
+          },
+          "V": {
+            "Actual": 4.396228588839078,
+            "Reference": 4.59,
+            "Difference": -0.1937714111609221,
+            "Percent": -4.221599371697648
+          },
+          "Front": {
+            "Actual": 0.005850032554492199,
+            "Reference": 0,
+            "Difference": 0.005850032554492199,
+            "Percent": null
+          },
+          "Crest": {
+            "Actual": 0.0722390963409869,
+            "Reference": 0.05,
+            "Difference": 0.02223909634098689,
+            "Percent": 44.47819268197377
+          },
+          "Tail": {
+            "Actual": 101.03637260815283,
+            "Reference": 11.2,
+            "Difference": 89.83637260815283,
+            "Percent": 802.1104697156502
+          },
+          "MaxLevel": 66.25632838235643
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+          "Q": {
+            "Actual": 121.91199987045603,
+            "Reference": 303.69,
+            "Difference": -181.77800012954395,
+            "Percent": -59.85643258900325
+          },
+          "H": {
+            "Actual": 6.264018652888076,
+            "Reference": 6.78,
+            "Difference": -0.5159813471119241,
+            "Percent": -7.610344352683251
+          },
+          "V": {
+            "Actual": 4.431110696859581,
+            "Reference": 4.61,
+            "Difference": -0.1788893031404193,
+            "Percent": -3.8804621071674483
+          },
+          "Front": {
+            "Actual": 0.04058040660888418,
+            "Reference": 0.04,
+            "Difference": 0.0005804066088841778,
+            "Percent": 1.4510165222104465
+          },
+          "Crest": {
+            "Actual": 0.5774986055631278,
+            "Reference": 0.41,
+            "Difference": 0.16749860556312784,
+            "Percent": 40.853318430031194
+          },
+          "Tail": {
+            "Actual": 101.42526149704172,
+            "Reference": 11.59,
+            "Difference": 89.83526149704171,
+            "Percent": 775.1101078260717
+          },
+          "MaxLevel": 65.26401865288807
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+          "Q": {
+            "Actual": 121.7259569039975,
+            "Reference": 298.67,
+            "Difference": -176.94404309600253,
+            "Percent": -59.24399608129458
+          },
+          "H": {
+            "Actual": 6.262083903580738,
+            "Reference": 6.73,
+            "Difference": -0.4679160964192626,
+            "Percent": -6.95269088290138
+          },
+          "V": {
+            "Actual": 4.427561420477355,
+            "Reference": 4.59,
+            "Difference": -0.16243857952264484,
+            "Percent": -3.5389668741316993
+          },
+          "Front": {
+            "Actual": 0.08029794580422417,
+            "Reference": 0.08,
+            "Difference": 0.0002979458042241673,
+            "Percent": 0.3724322552802084
+          },
+          "Crest": {
+            "Actual": 1.155057036123869,
+            "Reference": 0.83,
+            "Difference": 0.32505703612386905,
+            "Percent": 39.163498328177006
+          },
+          "Tail": {
+            "Actual": 101.86970594148616,
+            "Reference": 12.04,
+            "Difference": 89.82970594148617,
+            "Percent": 746.0939031684898
+          },
+          "MaxLevel": 64.26208390358073
+        }
+      ],
+      "Reference": [
+        {
+          "Q": 306.95,
+          "H": 6.82,
+          "V": 4.59,
+          "Front": 0,
+          "Peak": 0.05,
+          "Tail": 11.2
+        },
+        {
+          "Q": 303.69,
+          "H": 6.78,
+          "V": 4.61,
+          "Front": 0.04,
+          "Peak": 0.41,
+          "Tail": 11.59
+        },
+        {
+          "Q": 298.67,
+          "H": 6.73,
+          "V": 4.59,
+          "Front": 0.08,
+          "Peak": 0.83,
+          "Tail": 12.04
+        }
+      ]
+    },
+    "ExternalSource": {
+      "ModelVersion": "RG-Volna / experimental 1",
+      "Input": {
+        "CalculationMode": "\u041F\u043E\u0434 \u0412\u043E\u043B\u043D\u0443 \u00B7 \u044D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439",
+        "Method1997": {
+          "ReferenceDepth": 45,
+          "ReservoirWidth": 345,
+          "AreaFraction": 0.5
+        },
+        "VolnaComparison": {
+          "ReferenceDepth": 5,
+          "ReservoirWidth": 120,
+          "WidthFraction": 0.1,
+          "ReferenceSourceDischarge": 297.15,
+          "SourceProvenance": "Ot_GU \u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430 28.08.2026, Q0; \u0437\u0430\u0434\u0430\u043D\u043D\u044B\u0439 \u0432\u0445\u043E\u0434 \u0434\u043B\u044F \u0443\u0441\u043B\u043E\u0432\u043D\u043E\u0439 \u0441\u0432\u0435\u0440\u043A\u0438"
+        },
+        "Isodates": {
+          "LeftDepthStep": 1,
+          "RightDepthStep": 1,
+          "LeftVelocityStep": 1,
+          "RightVelocityStep": 1,
+          "TimeStepHours": 2
+        },
+        "SchemaVersion": 1,
+        "Name": "\u041E\u0440\u0435\u0448\u043A\u043E \u00B7 \u0441\u043E\u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u0441 \u0412\u043E\u043B\u043D\u043E\u0439 (\u043D\u0435 \u0432\u0430\u043B\u0438\u0434\u0430\u0446\u0438\u044F)",
+        "Scenario": "\u041F\u0440\u043E\u0440\u044B\u0432 \u043F\u043B\u043E\u0442\u0438\u043D\u044B",
+        "ReservoirLevel": 71.3,
+        "DamBed": 65.3,
+        "ReservoirVolume": 11.6,
+        "ReservoirArea": 2.32,
+        "ReservoirReferenceLevel": null,
+        "BreachWidth": 12,
+        "UseDestructionFraction": false,
+        "DamLength": 120,
+        "DestructionFraction": 0.1,
+        "SillElevation": 70.2,
+        "FormationMinutes": 0,
+        "DischargeCoefficient": 0.385,
+        "GateHeight": 2,
+        "OutletDiameter": 2,
+        "LowerDepth": 5,
+        "LowerBedElevation": null,
+        "LowerWidth": 140,
+        "LowerVelocity": 0.5,
+        "DurationHours": 3,
+        "Cells": 100,
+        "ArrivalThreshold": 0.05,
+        "EvacuationHours": 1.5,
+        "Notes": "\u0414\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u043E\u0435 \u0441\u043E\u043F\u043E\u0441\u0442\u0430\u0432\u043B\u0435\u043D\u0438\u0435 \u043F\u043E \u0438\u043C\u0435\u044E\u0449\u0438\u043C\u0441\u044F \u0434\u043E\u043A\u0443\u043C\u0435\u043D\u0442\u0430\u043C. K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 \u044D\u0442\u0430\u043B\u043E\u043D\u043D\u044B\u0445 H/V, \u043D\u0435 \u0438\u0437 \u0433\u0435\u043E\u043C\u0435\u0442\u0440\u0438\u0438. N\u0440=Kgm \u2014 \u043D\u0435\u043F\u0440\u043E\u0432\u0435\u0440\u0435\u043D\u043D\u0430\u044F \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. Q\u2080 \u0432\u044B\u0447\u0438\u0441\u043B\u044F\u0435\u0442\u0441\u044F \u043F\u043E \u0432\u043E\u0434\u043E\u0441\u043B\u0438\u0432\u0443, \u041D\u0415 \u043F\u043E\u0434\u0441\u0442\u0430\u0432\u043B\u0435\u043D \u0438\u0437 \u043E\u0442\u0447\u0451\u0442\u0430. \u0421\u043E\u0432\u043F\u0430\u0434\u0435\u043D\u0438\u0435 \u0441 \u00AB\u0412\u043E\u043B\u043D\u043E\u0439\u00BB \u043D\u0435 \u043E\u0431\u0435\u0449\u0430\u0435\u0442\u0441\u044F. \u0410\u0432\u0442\u043E\u0440 \u043F\u0440\u0438\u043B\u043E\u0436\u0435\u043D\u0438\u044F: Apdulium-beep.",
+        "Executor": "",
+        "HydroUnitNumber": "",
+        "Zones": {
+          "FloodDepth": 0,
+          "DangerDepth": 1.5,
+          "DestructionDepth": 3,
+          "UseDepthAndVelocity": false,
+          "AlternativeDepth": 1,
+          "AlternativeVelocity": 0.7,
+          "DestructionArrivalHours": 1
+        },
+        "CalculationHistory": [],
+        "Sections": [
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5878081079926527,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+            "Distance": 100,
+            "Bed": 60,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 72,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 73
+              },
+              {
+                "Distance": 65,
+                "Elevation": 74
+              },
+              {
+                "Distance": 69,
+                "Elevation": 75
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 70.5
+              },
+              {
+                "Distance": 95,
+                "Elevation": 71
+              },
+              {
+                "Distance": 105,
+                "Elevation": 71.4
+              }
+            ]
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5648288874981766,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+            "Distance": 800,
+            "Bed": 59,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 73,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 69
+              },
+              {
+                "Distance": 65,
+                "Elevation": 71
+              },
+              {
+                "Distance": 69,
+                "Elevation": 72
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 68
+              },
+              {
+                "Distance": 95,
+                "Elevation": 69
+              },
+              {
+                "Distance": 105,
+                "Elevation": 71
+              }
+            ]
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.5668546285616647,
+            "VolnaConnection": 1,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u043E\u0431\u0440\u0430\u0442\u043D\u043E\u0439 \u0444\u043E\u0440\u043C\u0443\u043B\u043E\u0439 (53) \u0438\u0437 \u043E\u043A\u0440\u0443\u0433\u043B\u0451\u043D\u043D\u044B\u0445 H/V \u043E\u0442\u0447\u0451\u0442\u0430 \u00AB\u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430\u00BB, \u0412\u043E\u043B\u043D\u0430 25.0, 28.08.2026. \u042D\u0442\u043E \u041D\u0415 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=1 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430 \u0441\u043E\u043E\u0442\u0432\u0435\u0442\u0441\u0442\u0432\u0438\u044F Kgm=1, \u0442\u0430\u0431\u043B\u0438\u0446\u0430 N\u0440 \u043E\u0442\u0441\u0443\u0442\u0441\u0442\u0432\u0443\u0435\u0442.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+            "Distance": 1600,
+            "Bed": 58,
+            "NormalDepth": 5,
+            "LeftWidth": 35,
+            "RightWidth": 73,
+            "InitialVelocity": 0.5,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [
+              {
+                "Distance": 55,
+                "Elevation": 68
+              },
+              {
+                "Distance": 65,
+                "Elevation": 70
+              },
+              {
+                "Distance": 69,
+                "Elevation": 72
+              }
+            ],
+            "RightBank": [
+              {
+                "Distance": 74,
+                "Elevation": 75
+              },
+              {
+                "Distance": 95,
+                "Elevation": 77
+              },
+              {
+                "Distance": 105,
+                "Elevation": 79
+              }
+            ]
+          }
+        ]
+      },
+      "VolnaComparison": {
+        "SourceRule": "Q\u2080 \u0437\u0430\u0434\u0430\u043D \u0438\u0437 \u043E\u0442\u0447\u0451\u0442\u0430; \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0444\u043E\u0440\u043C\u0443\u043B\u044B \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430",
+        "SourceProvenance": "Ot_GU \u041E\u0440\u0435\u0448\u043A\u043E \u0412\u043E\u043B\u0433\u0430 28.08.2026, Q0; \u0437\u0430\u0434\u0430\u043D\u043D\u044B\u0439 \u0432\u0445\u043E\u0434 \u0434\u043B\u044F \u0443\u0441\u043B\u043E\u0432\u043D\u043E\u0439 \u0441\u0432\u0435\u0440\u043A\u0438",
+        "ReservoirShape": 1,
+        "AccidentVolumeMillion": 11.6,
+        "ReleasedVolumeMillion": 1.933333333333333,
+        "BreachWidth": 12,
+        "HeadOverSill": 1.0999999999999943,
+        "WeirDischarge": 22.99593344485046,
+        "WeirDeviationPercent": -92.26116996639729,
+        "SourcePeakDischarge": 297.15,
+        "EmptyingHours": 7.814733798243807,
+        "ZeroDepth": 7.810543196761749,
+        "NoAccident": false,
+        "Iterations": 3,
+        "FrontCorrections": 0,
+        "SubsequentCorrections": 0
+      },
+      "Rows": [
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+          "Q": {
+            "Actual": 245.24019726344596,
+            "Reference": 306.95,
+            "Difference": -61.709802736554025,
+            "Percent": -20.104187241099215
+          },
+          "H": {
+            "Actual": 8.611451554205596,
+            "Reference": 6.82,
+            "Difference": 1.7914515542055955,
+            "Percent": 26.26761809685625
+          },
+          "V": {
+            "Actual": 5.157730901109883,
+            "Reference": 4.59,
+            "Difference": 0.5677309011098828,
+            "Percent": 12.368864947927726
+          },
+          "Front": {
+            "Actual": 0.0044427788697434965,
+            "Reference": 0,
+            "Difference": 0.0044427788697434965,
+            "Percent": null
+          },
+          "Crest": {
+            "Actual": 0.058374275191719595,
+            "Reference": 0.05,
+            "Difference": 0.008374275191719592,
+            "Percent": 16.748550383439188
+          },
+          "Tail": {
+            "Actual": 7.870289353799363,
+            "Reference": 11.2,
+            "Difference": -3.3297106462006365,
+            "Percent": -29.729559341077117
+          },
+          "MaxLevel": 68.6114515542056
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+          "Q": {
+            "Actual": 241.9838177386497,
+            "Reference": 303.69,
+            "Difference": -61.70618226135031,
+            "Percent": -20.31880610535425
+          },
+          "H": {
+            "Actual": 8.516463082250205,
+            "Reference": 6.78,
+            "Difference": 1.7364630822502045,
+            "Percent": 25.611549885696228
+          },
+          "V": {
+            "Actual": 5.16672935165546,
+            "Reference": 4.61,
+            "Difference": 0.5567293516554601,
+            "Percent": 12.076558604239906
+          },
+          "Front": {
+            "Actual": 0.03917315292413547,
+            "Reference": 0.04,
+            "Difference": -0.0008268470758645285,
+            "Percent": -2.067117689661324
+          },
+          "Crest": {
+            "Actual": 0.47002846806179455,
+            "Reference": 0.41,
+            "Difference": 0.06002846806179457,
+            "Percent": 14.641089771169401
+          },
+          "Tail": {
+            "Actual": 8.259178242688252,
+            "Reference": 11.59,
+            "Difference": -3.330821757311748,
+            "Percent": -28.73875545566651
+          },
+          "MaxLevel": 67.5164630822502
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+          "Q": {
+            "Actual": 235.70823021615772,
+            "Reference": 298.67,
+            "Difference": -62.9617697838423,
+            "Percent": -21.080714428580805
+          },
+          "H": {
+            "Actual": 8.417683131682182,
+            "Reference": 6.73,
+            "Difference": 1.6876831316821814,
+            "Percent": 25.077015329601515
+          },
+          "V": {
+            "Actual": 5.133356666612576,
+            "Reference": 4.59,
+            "Difference": 0.543356666612576,
+            "Percent": 11.83783587391234
+          },
+          "Front": {
+            "Actual": 0.07889069211947546,
+            "Reference": 0.08,
+            "Difference": -0.001109307880524546,
+            "Percent": -1.386634850655677
+          },
+          "Crest": {
+            "Actual": 0.9441656078937868,
+            "Reference": 0.83,
+            "Difference": 0.11416560789378682,
+            "Percent": 13.754892517323714
+          },
+          "Tail": {
+            "Actual": 8.703622687132697,
+            "Reference": 12.04,
+            "Difference": -3.3363773128673024,
+            "Percent": -27.710775023814804
+          },
+          "MaxLevel": 66.41768313168218
+        }
+      ],
+      "Reference": [
+        {
+          "Q": 306.95,
+          "H": 6.82,
+          "V": 4.59,
+          "Front": 0,
+          "Peak": 0.05,
+          "Tail": 11.2
+        },
+        {
+          "Q": 303.69,
+          "H": 6.78,
+          "V": 4.61,
+          "Front": 0.04,
+          "Peak": 0.41,
+          "Tail": 11.59
+        },
+        {
+          "Q": 298.67,
+          "H": 6.73,
+          "V": 4.59,
+          "Front": 0.08,
+          "Peak": 0.83,
+          "Tail": 12.04
+        }
+      ]
+    }
+  },
+  "Istra": {
+    "ReferenceSourceDischarge": 7964.49,
+    "SourceDeviationPercent": 66.32995682980771,
+    "ComputedSource": {
+      "ModelVersion": "RG-Volna / experimental 1",
+      "Input": {
+        "CalculationMode": "\u041F\u043E\u0434 \u0412\u043E\u043B\u043D\u0443 \u00B7 \u044D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439",
+        "Method1997": {
+          "ReferenceDepth": 45,
+          "ReservoirWidth": 345,
+          "AreaFraction": 0.5
+        },
+        "VolnaComparison": {
+          "ReferenceDepth": 10.3,
+          "ReservoirWidth": 2500,
+          "WidthFraction": 0.5,
+          "ReferenceSourceDischarge": null,
+          "SourceProvenance": ""
+        },
+        "Isodates": {
+          "LeftDepthStep": 1,
+          "RightDepthStep": 1,
+          "LeftVelocityStep": 1,
+          "RightVelocityStep": 1,
+          "TimeStepHours": 2
+        },
+        "SchemaVersion": 1,
+        "Name": "\u0418\u0441\u0442\u0440\u0430_\u0442\u0435\u0441\u04421 \u00B7 \u0434\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0441\u0432\u0435\u0440\u043A\u0430",
+        "Scenario": "\u041F\u0440\u043E\u0440\u044B\u0432 \u043F\u043B\u043E\u0442\u0438\u043D\u044B",
+        "ReservoirLevel": 92.1,
+        "DamBed": 81.8,
+        "ReservoirVolume": 731,
+        "ReservoirArea": 265,
+        "ReservoirReferenceLevel": null,
+        "BreachWidth": 18,
+        "UseDestructionFraction": false,
+        "DamLength": 120,
+        "DestructionFraction": 0.1,
+        "SillElevation": 88.66,
+        "FormationMinutes": 0,
+        "DischargeCoefficient": 0.385,
+        "GateHeight": 2,
+        "OutletDiameter": 2,
+        "LowerDepth": 5.5,
+        "LowerBedElevation": null,
+        "LowerWidth": 1000,
+        "LowerVelocity": 1,
+        "DurationHours": 2,
+        "Cells": 100,
+        "ArrivalThreshold": 0.05,
+        "EvacuationHours": 1.5,
+        "Notes": "",
+        "Executor": "",
+        "HydroUnitNumber": "",
+        "Zones": {
+          "FloodDepth": 0,
+          "DangerDepth": 1.5,
+          "DestructionDepth": 3,
+          "UseDepthAndVelocity": false,
+          "AlternativeDepth": 1,
+          "AlternativeVelocity": 0.7,
+          "DestructionArrivalHours": 1
+        },
+        "CalculationHistory": [],
+        "Sections": [
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.8368414256198344,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+            "Distance": 100,
+            "Bed": 73.7,
+            "NormalDepth": 3.6,
+            "LeftWidth": 450,
+            "RightWidth": 450,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 1.124132712639224,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+            "Distance": 34000,
+            "Bed": 70.72000000000001,
+            "NormalDepth": 4.21,
+            "LeftWidth": 250,
+            "RightWidth": 300,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.6981873951208097,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+            "Distance": 60000,
+            "Bed": 68.86,
+            "NormalDepth": 4.61,
+            "LeftWidth": 275,
+            "RightWidth": 275,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.7152478534265381,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 4",
+            "Distance": 80000,
+            "Bed": 66.27000000000001,
+            "NormalDepth": 5.77,
+            "LeftWidth": 350,
+            "RightWidth": 350,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.4719857762447923,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 5",
+            "Distance": 116000,
+            "Bed": 67,
+            "NormalDepth": 4.07,
+            "LeftWidth": 500,
+            "RightWidth": 500,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          }
+        ]
+      },
+      "VolnaComparison": {
+        "SourceRule": "Q\u2080=0,375\u00B7(\u0415\u0440\u00B7\u0412\u0432)\u00B7\u221A(2g)\u00B7(H\u0440\u2212P)^1,5; Mat_model.pdf, \u0441. 3, 5\u20136; \u0447\u0442\u0435\u043D\u0438\u0435 \u043D\u0430\u043F\u043E\u0440\u0430 H=H\u0440\u2212P",
+        "SourceProvenance": "Mat_model.pdf, \u0438\u0441\u0445. \u211661 \u043E\u0442 31.07.2025; \u0438\u043D\u0442\u0435\u0440\u043F\u0440\u0435\u0442\u0430\u0446\u0438\u044F \u0432 docs/volna-comparison.md",
+        "ReservoirShape": 3.733926128590971,
+        "AccidentVolumeMillion": 731,
+        "ReleasedVolumeMillion": 570.7380335861037,
+        "BreachWidth": 1250,
+        "HeadOverSill": 3.4399999999999977,
+        "WeirDischarge": 13247.332778714352,
+        "WeirDeviationPercent": null,
+        "SourcePeakDischarge": 13247.332778714352,
+        "EmptyingHours": 21.491019421198857,
+        "ZeroDepth": 9.594957165747346,
+        "NoAccident": false,
+        "Iterations": 5,
+        "FrontCorrections": 0,
+        "SubsequentCorrections": 0
+      },
+      "Rows": [
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+          "Q": {
+            "Actual": 15876.164948203264,
+            "Reference": 10711.6,
+            "Difference": 5164.564948203264,
+            "Percent": 48.21469199935831
+          },
+          "H": {
+            "Actual": 12.159692713364043,
+            "Reference": 7.25,
+            "Difference": 4.909692713364043,
+            "Percent": 67.71989949467645
+          },
+          "V": {
+            "Actual": 5.698295582204328,
+            "Reference": 4.4,
+            "Difference": 1.2982955822043278,
+            "Percent": 29.506717777371083
+          },
+          "Front": {
+            "Actual": 0.004812808723844448,
+            "Reference": 0.01,
+            "Difference": -0.005187191276155552,
+            "Percent": -51.871912761555514
+          },
+          "Crest": {
+            "Actual": 0.024211862150694544,
+            "Reference": 0.02,
+            "Difference": 0.004211862150694544,
+            "Percent": 21.059310753472715
+          },
+          "Tail": {
+            "Actual": 21.518797198976635,
+            "Reference": 35.77,
+            "Difference": -14.251202801023368,
+            "Percent": -39.84121554661271
+          },
+          "MaxLevel": 85.85969271336404
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+          "Q": {
+            "Actual": 11714.77046905503,
+            "Reference": 8672.84,
+            "Difference": 3041.9304690550307,
+            "Percent": 35.07421408736966
+          },
+          "H": {
+            "Actual": 13.36835954620406,
+            "Reference": 8.27,
+            "Difference": 5.09835954620406,
+            "Percent": 61.648845782394936
+          },
+          "V": {
+            "Actual": 5.55607041264041,
+            "Reference": 4.37,
+            "Difference": 1.1860704126404098,
+            "Percent": 27.141199373922433
+          },
+          "Front": {
+            "Actual": 2.140376210328334,
+            "Reference": 2.07,
+            "Difference": 0.0703762103283343,
+            "Percent": 3.399816924074117
+          },
+          "Crest": {
+            "Actual": 8.577233102912068,
+            "Reference": 5.61,
+            "Difference": 2.9672331029120675,
+            "Percent": 52.89185566688177
+          },
+          "Tail": {
+            "Actual": 30.9354638656433,
+            "Reference": 45.19,
+            "Difference": -14.254536134356698,
+            "Percent": -31.543563032433497
+          },
+          "MaxLevel": 84.08835954620407
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+          "Q": {
+            "Actual": 10122.622491141212,
+            "Reference": 7950.99,
+            "Difference": 2171.632491141212,
+            "Percent": 27.312730756059466
+          },
+          "H": {
+            "Actual": 14.834800643746368,
+            "Reference": 9.47,
+            "Difference": 5.364800643746367,
+            "Percent": 56.650481982538196
+          },
+          "V": {
+            "Actual": 6.545872721509462,
+            "Reference": 5.23,
+            "Difference": 1.3158727215094617,
+            "Percent": 25.16009027742756
+          },
+          "Front": {
+            "Actual": 3.5398948508463515,
+            "Reference": 3.67,
+            "Difference": -0.13010514915364846,
+            "Percent": -3.545099431979526
+          },
+          "Crest": {
+            "Actual": 15.079050384422096,
+            "Reference": 10.44,
+            "Difference": 4.639050384422097,
+            "Percent": 44.43534850979021
+          },
+          "Tail": {
+            "Actual": 38.15768608786552,
+            "Reference": 52.41,
+            "Difference": -14.252313912134476,
+            "Percent": -27.193882679134664
+          },
+          "MaxLevel": 83.69480064374636
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 4",
+          "Q": {
+            "Actual": 9606.601971441269,
+            "Reference": 8253.04,
+            "Difference": 1353.5619714412678,
+            "Percent": 16.40076834040871
+          },
+          "H": {
+            "Actual": 14.877269102721254,
+            "Reference": 9.86,
+            "Difference": 5.017269102721254,
+            "Percent": 50.885082177700355
+          },
+          "V": {
+            "Actual": 6.522553844615356,
+            "Reference": 5.31,
+            "Difference": 1.212553844615356,
+            "Percent": 22.83528897580709
+          },
+          "Front": {
+            "Actual": 4.506988490119618,
+            "Reference": 4.69,
+            "Difference": -0.18301150988038195,
+            "Percent": -3.902164389773599
+          },
+          "Crest": {
+            "Actual": 20.877061919088806,
+            "Reference": 14.61,
+            "Difference": 6.267061919088807,
+            "Percent": 42.89570102045728
+          },
+          "Tail": {
+            "Actual": 43.71324164342108,
+            "Reference": 57.97,
+            "Difference": -14.25675835657892,
+            "Percent": -24.593338548523235
+          },
+          "MaxLevel": 81.14726910272127
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 5",
+          "Q": {
+            "Actual": 8489.337792827648,
+            "Reference": 7491.75,
+            "Difference": 997.5877928276477,
+            "Percent": 13.31581797080319
+          },
+          "H": {
+            "Actual": 10.23325820257415,
+            "Reference": 7.03,
+            "Difference": 3.2032582025741503,
+            "Percent": 45.565550534482924
+          },
+          "V": {
+            "Actual": 5.8394865875354,
+            "Reference": 4.84,
+            "Difference": 0.9994865875354,
+            "Percent": 20.650549329243795
+          },
+          "Front": {
+            "Actual": 6.427071914261323,
+            "Reference": 6.66,
+            "Difference": -0.23292808573867685,
+            "Percent": -3.497418704784938
+          },
+          "Crest": {
+            "Actual": 31.490118455221747,
+            "Reference": 22.85,
+            "Difference": 8.640118455221746,
+            "Percent": 37.812334596156425
+          },
+          "Tail": {
+            "Actual": 53.71324164342108,
+            "Reference": 67.97,
+            "Difference": -14.25675835657892,
+            "Percent": -20.975074822096396
+          },
+          "MaxLevel": 77.23325820257415
+        }
+      ],
+      "Reference": [
+        {
+          "Q": 10711.6,
+          "H": 7.25,
+          "V": 4.4,
+          "Front": 0.01,
+          "Peak": 0.02,
+          "Tail": 35.77
+        },
+        {
+          "Q": 8672.84,
+          "H": 8.27,
+          "V": 4.37,
+          "Front": 2.07,
+          "Peak": 5.61,
+          "Tail": 45.19
+        },
+        {
+          "Q": 7950.99,
+          "H": 9.47,
+          "V": 5.23,
+          "Front": 3.67,
+          "Peak": 10.44,
+          "Tail": 52.41
+        },
+        {
+          "Q": 8253.04,
+          "H": 9.86,
+          "V": 5.31,
+          "Front": 4.69,
+          "Peak": 14.61,
+          "Tail": 57.97
+        },
+        {
+          "Q": 7491.75,
+          "H": 7.03,
+          "V": 4.84,
+          "Front": 6.66,
+          "Peak": 22.85,
+          "Tail": 67.97
+        }
+      ]
+    },
+    "ExternalSource": {
+      "ModelVersion": "RG-Volna / experimental 1",
+      "Input": {
+        "CalculationMode": "\u041F\u043E\u0434 \u0412\u043E\u043B\u043D\u0443 \u00B7 \u044D\u043A\u0441\u043F\u0435\u0440\u0438\u043C\u0435\u043D\u0442\u0430\u043B\u044C\u043D\u044B\u0439",
+        "Method1997": {
+          "ReferenceDepth": 45,
+          "ReservoirWidth": 345,
+          "AreaFraction": 0.5
+        },
+        "VolnaComparison": {
+          "ReferenceDepth": 10.3,
+          "ReservoirWidth": 2500,
+          "WidthFraction": 0.5,
+          "ReferenceSourceDischarge": 7964.49,
+          "SourceProvenance": "Ot_GU \u0418\u0441\u0442\u0440\u0430_\u0442\u0435\u0441\u04421 02.02.2024 21.0, \u0441\u0442\u0440\u043E\u043A\u0430 0: Q0=7964.49. \u0423\u0441\u043B\u043E\u0432\u043D\u0430\u044F \u0441\u0432\u0435\u0440\u043A\u0430, \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430."
+        },
+        "Isodates": {
+          "LeftDepthStep": 1,
+          "RightDepthStep": 1,
+          "LeftVelocityStep": 1,
+          "RightVelocityStep": 1,
+          "TimeStepHours": 2
+        },
+        "SchemaVersion": 1,
+        "Name": "\u0418\u0441\u0442\u0440\u0430_\u0442\u0435\u0441\u04421 \u00B7 \u0434\u0438\u0430\u0433\u043D\u043E\u0441\u0442\u0438\u0447\u0435\u0441\u043A\u0430\u044F \u0441\u0432\u0435\u0440\u043A\u0430",
+        "Scenario": "\u041F\u0440\u043E\u0440\u044B\u0432 \u043F\u043B\u043E\u0442\u0438\u043D\u044B",
+        "ReservoirLevel": 92.1,
+        "DamBed": 81.8,
+        "ReservoirVolume": 731,
+        "ReservoirArea": 265,
+        "ReservoirReferenceLevel": null,
+        "BreachWidth": 18,
+        "UseDestructionFraction": false,
+        "DamLength": 120,
+        "DestructionFraction": 0.1,
+        "SillElevation": 88.66,
+        "FormationMinutes": 0,
+        "DischargeCoefficient": 0.385,
+        "GateHeight": 2,
+        "OutletDiameter": 2,
+        "LowerDepth": 5.5,
+        "LowerBedElevation": null,
+        "LowerWidth": 1000,
+        "LowerVelocity": 1,
+        "DurationHours": 2,
+        "Cells": 100,
+        "ArrivalThreshold": 0.05,
+        "EvacuationHours": 1.5,
+        "Notes": "",
+        "Executor": "",
+        "HydroUnitNumber": "",
+        "Zones": {
+          "FloodDepth": 0,
+          "DangerDepth": 1.5,
+          "DestructionDepth": 3,
+          "UseDepthAndVelocity": false,
+          "AlternativeDepth": 1,
+          "AlternativeVelocity": 0.7,
+          "DestructionArrivalHours": 1
+        },
+        "CalculationHistory": [],
+        "Sections": [
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.8368414256198344,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+            "Distance": 100,
+            "Bed": 73.7,
+            "NormalDepth": 3.6,
+            "LeftWidth": 450,
+            "RightWidth": 450,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 1.124132712639224,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+            "Distance": 34000,
+            "Bed": 70.72000000000001,
+            "NormalDepth": 4.21,
+            "LeftWidth": 250,
+            "RightWidth": 300,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.6981873951208097,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+            "Distance": 60000,
+            "Bed": 68.86,
+            "NormalDepth": 4.61,
+            "LeftWidth": 275,
+            "RightWidth": 275,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.7152478534265381,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 4",
+            "Distance": 80000,
+            "Bed": 66.27000000000001,
+            "NormalDepth": 5.77,
+            "LeftWidth": 350,
+            "RightWidth": 350,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          },
+          {
+            "ActualDryingHours": null,
+            "VolnaShape": 0.4719857762447923,
+            "VolnaConnection": 1.3,
+            "VolnaCoefficientSource": "K \u0432\u043E\u0441\u0441\u0442\u0430\u043D\u043E\u0432\u043B\u0435\u043D \u0438\u0437 H/V \u044D\u0442\u0430\u043B\u043E\u043D\u0430 \u043F\u043E (53), \u043D\u0435 \u043D\u0435\u0437\u0430\u0432\u0438\u0441\u0438\u043C\u0430\u044F \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 V. N\u0440=Kgm=1.3 \u2014 \u0433\u0438\u043F\u043E\u0442\u0435\u0437\u0430. \u041F\u0440\u043E\u0444\u0438\u043B\u0438 \u0432 \u044D\u0442\u043E\u043C \u0442\u0435\u0441\u0442\u0435 \u043D\u0435 \u0437\u0430\u0434\u0430\u043D\u044B: \u0437\u043E\u043D\u044B \u043D\u0435 \u0441\u0432\u0435\u0440\u044F\u044E\u0442\u0441\u044F.",
+            "MethodShape": 1,
+            "MethodConnection": 1,
+            "MethodCoefficientSource": "",
+            "Name": "\u0421\u0442\u0432\u043E\u0440 5",
+            "Distance": 116000,
+            "Bed": 67,
+            "NormalDepth": 4.07,
+            "LeftWidth": 500,
+            "RightWidth": 500,
+            "InitialVelocity": 1,
+            "Manning": 0.035,
+            "DrainageFactor": 1,
+            "LeftBank": [],
+            "RightBank": []
+          }
+        ]
+      },
+      "VolnaComparison": {
+        "SourceRule": "Q\u2080 \u0437\u0430\u0434\u0430\u043D \u0438\u0437 \u043E\u0442\u0447\u0451\u0442\u0430; \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0444\u043E\u0440\u043C\u0443\u043B\u044B \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430",
+        "SourceProvenance": "Ot_GU \u0418\u0441\u0442\u0440\u0430_\u0442\u0435\u0441\u04421 02.02.2024 21.0, \u0441\u0442\u0440\u043E\u043A\u0430 0: Q0=7964.49. \u0423\u0441\u043B\u043E\u0432\u043D\u0430\u044F \u0441\u0432\u0435\u0440\u043A\u0430, \u043D\u0435 \u043F\u0440\u043E\u0432\u0435\u0440\u043A\u0430 \u0438\u0441\u0442\u043E\u0447\u043D\u0438\u043A\u0430.",
+        "ReservoirShape": 3.733926128590971,
+        "AccidentVolumeMillion": 731,
+        "ReleasedVolumeMillion": 570.7380335861037,
+        "BreachWidth": 1250,
+        "HeadOverSill": 3.4399999999999977,
+        "WeirDischarge": 13247.332778714352,
+        "WeirDeviationPercent": 66.32995682980771,
+        "SourcePeakDischarge": 7964.49,
+        "EmptyingHours": 35.746003325565646,
+        "ZeroDepth": 7.830517358852811,
+        "NoAccident": false,
+        "Iterations": 5,
+        "FrontCorrections": 0,
+        "SubsequentCorrections": 0
+      },
+      "Rows": [
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 1",
+          "Q": {
+            "Actual": 10002.64893569638,
+            "Reference": 10711.6,
+            "Difference": -708.951064303621,
+            "Percent": -6.618535646435841
+          },
+          "H": {
+            "Actual": 10.110985642893791,
+            "Reference": 7.25,
+            "Difference": 2.860985642893791,
+            "Percent": 39.46187093646609
+          },
+          "V": {
+            "Actual": 5.19613493024381,
+            "Reference": 4.4,
+            "Difference": 0.7961349302438094,
+            "Percent": 18.09397568735931
+          },
+          "Front": {
+            "Actual": 0.005119540710889837,
+            "Reference": 0.01,
+            "Difference": -0.004880459289110163,
+            "Percent": -48.80459289110163
+          },
+          "Crest": {
+            "Actual": 0.02738257630367929,
+            "Reference": 0.02,
+            "Difference": 0.007382576303679288,
+            "Percent": 36.912881518396446
+          },
+          "Tail": {
+            "Actual": 35.773781103343424,
+            "Reference": 35.77,
+            "Difference": 0.003781103343420966,
+            "Percent": 0.010570599226777944
+          },
+          "MaxLevel": 83.8109856428938
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 2",
+          "Q": {
+            "Actual": 8068.637459684281,
+            "Reference": 8672.84,
+            "Difference": -604.2025403157195,
+            "Percent": -6.966605406253534
+          },
+          "H": {
+            "Actual": 11.696635645295581,
+            "Reference": 8.27,
+            "Difference": 3.4266356452955815,
+            "Percent": 41.43453017286072
+          },
+          "V": {
+            "Actual": 5.197077139371807,
+            "Reference": 4.37,
+            "Difference": 0.8270771393718066,
+            "Percent": 18.926250328874296
+          },
+          "Front": {
+            "Actual": 2.1406829423153795,
+            "Reference": 2.07,
+            "Difference": 0.07068294231537964,
+            "Percent": 3.414634894462787
+          },
+          "Crest": {
+            "Actual": 9.377498460935508,
+            "Reference": 5.61,
+            "Difference": 3.7674984609355073,
+            "Percent": 67.15683531079335
+          },
+          "Tail": {
+            "Actual": 45.19044777001009,
+            "Reference": 45.19,
+            "Difference": 0.00044777001009066453,
+            "Percent": 0.0009908608322506396
+          },
+          "MaxLevel": 82.4166356452956
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 3",
+          "Q": {
+            "Actual": 7451.104725579633,
+            "Reference": 7950.99,
+            "Difference": -499.88527442036684,
+            "Percent": -6.287082167382518
+          },
+          "H": {
+            "Actual": 13.032231447546302,
+            "Reference": 9.47,
+            "Difference": 3.562231447546301,
+            "Percent": 37.61596037535693
+          },
+          "V": {
+            "Actual": 6.135304069523451,
+            "Reference": 5.23,
+            "Difference": 0.9053040695234502,
+            "Percent": 17.309829245190244
+          },
+          "Front": {
+            "Actual": 3.540201582833397,
+            "Reference": 3.67,
+            "Difference": -0.12979841716660312,
+            "Percent": -3.5367416121690254
+          },
+          "Crest": {
+            "Actual": 16.466125629558938,
+            "Reference": 10.44,
+            "Difference": 6.026125629558939,
+            "Percent": 57.721509861675656
+          },
+          "Tail": {
+            "Actual": 52.41266999223231,
+            "Reference": 52.41,
+            "Difference": 0.002669992232313234,
+            "Percent": 0.0050944328034985276
+          },
+          "MaxLevel": 81.8922314475463
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 4",
+          "Q": {
+            "Actual": 7450.199386069999,
+            "Reference": 8253.04,
+            "Difference": -802.8406139300023,
+            "Percent": -9.727816827859826
+          },
+          "H": {
+            "Actual": 13.371484818884033,
+            "Reference": 9.86,
+            "Difference": 3.5114848188840337,
+            "Percent": 35.613436296998316
+          },
+          "V": {
+            "Actual": 6.183663971444271,
+            "Reference": 5.31,
+            "Difference": 0.8736639714442713,
+            "Percent": 16.453182136426946
+          },
+          "Front": {
+            "Actual": 4.507295222106664,
+            "Reference": 4.69,
+            "Difference": -0.1827047778933366,
+            "Percent": -3.895624262118047
+          },
+          "Crest": {
+            "Actual": 22.691855096768926,
+            "Reference": 14.61,
+            "Difference": 8.081855096768926,
+            "Percent": 55.31728334544097
+          },
+          "Tail": {
+            "Actual": 57.96822554778787,
+            "Reference": 57.97,
+            "Difference": -0.001774452212131905,
+            "Percent": -0.003060983633140779
+          },
+          "MaxLevel": 79.64148481888404
+        },
+        {
+          "Name": "\u0421\u0442\u0432\u043E\u0440 5",
+          "Q": {
+            "Actual": 6936.149564236502,
+            "Reference": 7491.75,
+            "Difference": -555.6004357634984,
+            "Percent": -7.416163590129122
+          },
+          "H": {
+            "Actual": 9.310806651743423,
+            "Reference": 7.03,
+            "Difference": 2.280806651743423,
+            "Percent": 32.44390685268026
+          },
+          "V": {
+            "Actual": 5.5700789800218695,
+            "Reference": 4.84,
+            "Difference": 0.7300789800218697,
+            "Percent": 15.084276446732847
+          },
+          "Front": {
+            "Actual": 6.427378646248369,
+            "Reference": 6.66,
+            "Difference": -0.2326213537516315,
+            "Percent": -3.492813119393867
+          },
+          "Crest": {
+            "Actual": 33.995154619621935,
+            "Reference": 22.85,
+            "Difference": 11.145154619621934,
+            "Percent": 48.77529374013976
+          },
+          "Tail": {
+            "Actual": 67.96822554778787,
+            "Reference": 67.97,
+            "Difference": -0.001774452212131905,
+            "Percent": -0.002610640300326761
+          },
+          "MaxLevel": 76.31080665174342
+        }
+      ],
+      "Reference": [
+        {
+          "Q": 10711.6,
+          "H": 7.25,
+          "V": 4.4,
+          "Front": 0.01,
+          "Peak": 0.02,
+          "Tail": 35.77
+        },
+        {
+          "Q": 8672.84,
+          "H": 8.27,
+          "V": 4.37,
+          "Front": 2.07,
+          "Peak": 5.61,
+          "Tail": 45.19
+        },
+        {
+          "Q": 7950.99,
+          "H": 9.47,
+          "V": 5.23,
+          "Front": 3.67,
+          "Peak": 10.44,
+          "Tail": 52.41
+        },
+        {
+          "Q": 8253.04,
+          "H": 9.86,
+          "V": 5.31,
+          "Front": 4.69,
+          "Peak": 14.61,
+          "Tail": 57.97
+        },
+        {
+          "Q": 7491.75,
+          "H": 7.03,
+          "V": 4.84,
+          "Front": 6.66,
+          "Peak": 22.85,
+          "Tail": 67.97
+        }
+      ]
+    }
+  },
+  "Test1_6": {
+    "Status": "Tc component only: full 23-section primary data unavailable",
+    "Tc": 207.11362377154418,
+    "ReferenceTc": 207.11
+  },
+  "Test1_7": {
+    "Status": "Not checked: full 30-section primary input/output unavailable; no synthetic replacement"
+  }
+}
